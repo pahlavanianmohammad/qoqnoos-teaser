@@ -12,10 +12,10 @@ A one-page answer to "what is live, what is left". Update the table at the top w
 |---|---|---|---|
 | Aparat | <https://aparat.com/v/nez1sa0> | فارسی | ✅ published |
 | LinkedIn | <https://lnkd.in/p/dFyDq6Ar> | English | ✅ published |
-| GitHub repo | <https://github.com/pahlavanianmohammad/qoqnoos-teaser> | both | ⬜ not pushed yet — see `01-github.md` |
-| GitHub Pages | <https://pahlavanianmohammad.github.io/qoqnoos-teaser/> | both | ⬜ after the repo is public |
+| GitHub repo | <https://github.com/pahlavanianmohammad/qoqnoos-teaser> | both | ✅ pushed — 111 files, `main` |
+| GitHub Pages | <https://pahlavanianmohammad.github.io/qoqnoos-teaser/> | both | ✅ live, built from `main` / root |
 | Telegram channel | two posts in `telegram-posts-2026-12-20.docx` | فارسی | ⬜ to post |
-| Release `v1.0.0` with the MP4 | repo → Releases | — | ⬜ after push |
+| Release `v1.0.0` with the MP4 | <https://github.com/pahlavanianmohammad/qoqnoos-teaser/releases/tag/v1.0.0> | — | ✅ published, 720p MP4 attached |
 
 Both published links are already wired into the site and the README: the hero buttons, a "where the film lives" section, and the footer of `index.html`, plus the "Start where you are" bullets at the top of `README.md`.
 
@@ -25,18 +25,13 @@ Both published links are already wired into the site and the README: the hero bu
 
 ## What is left, in order
 
-### 1. Put the repo on GitHub
+### 1. Put the repo on GitHub — ✅ done (27 December 2026)
 
-The exact steps are in `01-github.md` (GitHub Desktop route, plus a terminal route and a troubleshooting table). The short version:
+Pushed from the local repository to `main` (111 files, 112.8 MB): code, docs, prompts, overlays, stills, audio and the 720p HandBrake render. Repository description, topics, homepage and Discussions are set; Pages is built from `main` / root and serving; release `v1.0.0` carries `qoqnoos-teaser-83s.mp4` as an asset. The manual route in `01-github.md` stays as a reference for anyone rebuilding it.
 
-1. GitHub Desktop → **File ▸ Add local repository…** → this folder → **create a repository here instead** → name `qoqnoos-teaser`, *Initialize with a README* **unchecked** → **Create repository**.
-2. Commit (summary is suggested in `01-github.md`), then **Publish repository** with *Keep this code private* **unchecked**.
-3. On the repo page: **About ▸ ⚙️** → description from `01-github.md`, topics, social preview `gallery/01-title.jpg`.
-4. **Releases ▸ Draft a new release** → tag `v1.0.0`, attach `renders/qoqnoos-teaser-83s.mp4`, publish.
-5. **Settings ▸ Pages** → Deploy from a branch → `main` / `/ (root)` → Save. Wait a minute, then put `https://pahlavanianmohammad.github.io/qoqnoos-teaser/` in **About ▸ ⚙️ ▸ Website**.
-6. **Issues ▸ New issue** → "What broke, and what I would do differently" → link `docs/failures.md` → **Pin issue**.
+Verified live: the Pages URL returns 200 with both languages, the embedded film streams (9,056,639 bytes), and the `docs/`, `gallery/` and `assets/` links resolve.
 
-Check: open the Pages URL in a private window; press play once; switch to English and refresh (the choice should stick).
+Still optional on the repo: social preview image (`gallery/01-title.jpg`) and the pinned "What broke" issue pointing at `docs/failures.md`.
 
 ### 2. Post the two Telegram posts
 
