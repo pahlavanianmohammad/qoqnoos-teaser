@@ -1,0 +1,19 @@
+# build output - everything here is reproducible from the scripts
+build/
+*.pyc
+__pycache__/
+.venv/
+
+# working frames, contact sheets, one-offs
+*.jpg
+!gallery/*.jpg
+!before-after/*.jpg
+!press/*.jpg
+!assets/**/*.jpg
+
+# OS clutter
+Thumbs.db
+.DS_Store
+
+# local ffmpeg logs
+*.log

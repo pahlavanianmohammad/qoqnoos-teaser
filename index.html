@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentic AI Video Mastering — Qoqnoos Event Teaser</title>
+<meta name="description" content="An 83-second event film made without a camera or an editor, with an agentic AI — and every step, prompt and failure written down.">
+<meta property="og:title" content="Agentic AI Video Mastering — Qoqnoos Event Teaser">
+<meta property="og:description" content="83 seconds. 2494 frames. Zero hands on the timeline. The full production record, in Persian and English.">
+<meta property="og:image" content="gallery/01-title.jpg">
+<link rel="icon" href="assets/brand/logo-white.png">
+<style>
+  :root{
+    --bg:#0B0B0C; --panel:#131315; --panel2:#18181b; --line:#2a2a2e;
+    --ink:#F2EDE4; --muted:#a8a29a; --gold:#FFC476; --gold-dim:#c99a5c;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Vazirmatn","Segoe UI",Tahoma,system-ui,sans-serif;
+    line-height:1.75; font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  html[dir="ltr"] body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif; line-height:1.65}
+  a{color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(255,196,118,.25)}
+  a:hover{border-bottom-color:var(--gold)}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 22px}
+  header{
+    position:sticky; top:0; z-index:20; backdrop-filter:blur(10px);
+    background:rgba(11,11,12,.82); border-bottom:1px solid var(--line);
+  }
+  header .wrap{display:flex; align-items:center; gap:14px; height:62px}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:.2px}
+  .brand img{height:26px; width:auto; opacity:.95}
+  .brand span{font-size:14px; color:var(--muted); font-weight:400}
+  .spacer{flex:1}
+  .langs{display:flex; border:1px solid var(--line); border-radius:999px; overflow:hidden}
+  .langs button{
+    background:transparent; color:var(--muted); border:0; padding:7px 14px;
+    font:inherit; font-size:13px; cursor:pointer;
+  }
+  .langs button[aria-pressed="true"]{background:var(--gold); color:#141210; font-weight:700}
+  .langs button:focus-visible{outline:2px solid var(--gold); outline-offset:-2px}
+
+  section{padding:64px 0; border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:0}
+  h1{font-size:clamp(28px,5vw,52px); line-height:1.25; margin:0 0 14px; letter-spacing:-.5px}
+  h2{font-size:clamp(22px,3vw,30px); margin:0 0 18px; line-height:1.35}
+  h3{font-size:18px; margin:0 0 8px}
+  p{margin:0 0 16px; color:#ded8cf}
+  .lead{font-size:19px; color:#e9e3da}
+  .muted{color:var(--muted); font-size:15px}
+  .eyebrow{
+    display:inline-block; font-size:12.5px; letter-spacing:1.4px; color:var(--gold);
+    text-transform:uppercase; margin-bottom:12px;
+  }
+
+  .hero{padding-top:54px}
+  .hero .grid{display:grid; grid-template-columns:1.05fr .95fr; gap:40px; align-items:center}
+  .hero video{
+    width:100%; border-radius:14px; border:1px solid var(--line);
+    background:#000; aspect-ratio:16/9; display:block;
+  }
+  .cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px}
+  .btn{
+    display:inline-block; padding:11px 18px; border-radius:999px; border:1px solid var(--line);
+    color:var(--ink); font-size:14.5px; border-bottom-width:1px;
+  }
+  .btn:hover{border-color:var(--gold); color:var(--gold)}
+  .btn.primary{background:var(--gold); color:#141210; border-color:var(--gold); font-weight:700}
+  .btn.primary:hover{background:#ffd39a; color:#141210}
+
+  .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:8px}
+  .stat{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px}
+  .stat b{display:block; font-size:24px; color:var(--gold); line-height:1.2}
+  .stat span{font-size:13.5px; color:var(--muted)}
+
+  .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:10px}
+  .card{background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:20px}
+  .card p{font-size:15px; margin-bottom:12px}
+  .card a{font-size:14.5px}
+  .card .tag{font-size:12px; color:var(--gold); letter-spacing:1px}
+
+  ol.steps{counter-reset:s; list-style:none; padding:0; margin:0; display:grid; gap:2px}
+  ol.steps li{
+    counter-increment:s; position:relative; padding:16px 0 16px 0;
+    border-bottom:1px dashed var(--line); display:grid; grid-template-columns:52px 1fr; gap:16px;
+  }
+  html[dir="rtl"] ol.steps li{grid-template-columns:52px 1fr}
+  ol.steps li:before{
+    content:counter(s); font-size:26px; color:var(--gold); font-weight:700;
+    border:1px solid var(--line); border-radius:10px; height:44px; width:44px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  ol.steps b{display:block; margin-bottom:2px}
+  ol.steps span{color:var(--muted); font-size:15px}
+
+  .quote{
+    border-inline-start:3px solid var(--gold); padding:6px 18px; margin:22px 0;
+    color:#e6dfd6; font-size:17px;
+  }
+  .files{columns:2; column-gap:32px; font-size:15px}
+  .files code{color:var(--gold); font-size:13.5px}
+  .files div{break-inside:avoid; margin-bottom:10px; color:#d7d1c8}
+
+  footer{padding:44px 0 60px; color:var(--muted); font-size:14px}
+  footer .row{display:flex; flex-wrap:wrap; gap:18px; justify-content:space-between}
+  .hide{display:none !important}
+
+  @media (max-width:860px){
+    .hero .grid{grid-template-columns:1fr; gap:26px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .cards{grid-template-columns:1fr}
+    .files{columns:1}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <img src="assets/brand/logo-white.png" alt="">
+      <div>Agentic AI Video Mastering <span>· Qoqnoos</span></div>
+    </div>
+    <div class="spacer"></div>
+    <div class="langs" role="group" aria-label="Language">
+      <button id="btn-fa" aria-pressed="true">فارسی</button>
+      <button id="btn-en" aria-pressed="false">English</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================ PERSIAN ============================ -->
+<div id="lang-fa" lang="fa" dir="rtl">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <span class="eyebrow">ققنوس · رویداد ملی تولید محتوا با هوش مصنوعی</span>
+          <h1>استادیِ ویدیو با هوش مصنوعی عامل‌محور</h1>
+          <p class="lead">
+            یک فیلم ۸۳ ثانیه‌ای، بدون دوربین، بدون تدوینگر، بدون نرم‌افزار موشن‌گرافیک —
+            ساخته‌شده در گفت‌وگو با یک عامل هوش مصنوعی، و مستندشده قدم‌به‌قدم.
+          </p>
+          <p class="muted">
+            این صفحه برای دو نفر است: کسی که تازه شروع کرده و می‌خواهد بفهمد چه شد،
+            و کسی که حرفه‌ای است و می‌خواهد همان را اجرا کند.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="renders/qoqnoos-teaser-83s.mp4">تماشای فیلم</a>
+            <a class="btn" href="https://aparat.com/v/nez1sa0">تماشا در آپارات ↗</a>
+            <a class="btn" href="docs/00-start-here.md">از اینجا شروع کن</a>
+            <a class="btn" href="https://github.com/pahlavanianmohammad/qoqnoos-teaser">مخزن گیت‌هاب</a>
+          </div>
+        </div>
+        <div>
+          <video controls preload="none" poster="gallery/01-title.jpg" playsinline>
+            <source src="renders/qoqnoos-teaser-83s.mp4" type="video/mp4">
+            مرورگر شما ویدیو را پخش نمی‌کند. <a href="renders/qoqnoos-teaser-83s.mp4">دانلود</a>
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">در یک نگاه</span>
+      <h2>فیلم، دقیقاً چه چیزی است</h2>
+      <div class="stats">
+        <div class="stat"><b>۸۳٫۱۳</b><span>ثانیه · ۲۴۹۴ فریم</span></div>
+        <div class="stat"><b>۰</b><span>دستِ انسان روی تایم‌لاین</span></div>
+        <div class="stat"><b>۱۳</b><span>شکست مستندشده، با راه‌حل</span></div>
+        <div class="stat"><b>۱</b><span>تیک صدا، ۱۰۵ ثانیه</span></div>
+      </div>
+      <p style="margin-top:26px">
+        رویداد پوستر داشت و بریف، اما هیچ تصویری نداشت. نُه تصویر ساخته شد، یک کلیپ پنج‌ثانیه‌ای
+        ترمیم و باززمان‌بندی شد، متن با یک تیک صدا خوانده شد، و یک خط تولید پایتون و ffmpeg
+        همه را روی هم نشاند — بر حسب فریم، نه ثانیه.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">از کجا شروع کنم؟</span>
+      <h2>سه در، برای سه نوع آدم</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="tag">تماشا</div>
+          <h3>فقط می‌خواهم ببینم</h3>
+          <p>۸۳ ثانیه، با صدای فارسی. همین.</p>
+          <a href="renders/qoqnoos-teaser-83s.mp4">فایل فیلم</a>
+        </div>
+        <div class="card">
+          <div class="tag">یاد گرفتن</div>
+          <h3>تازه‌کارم، فنی نیستم</h3>
+          <p>بدون اصطلاح تخصصی، بدون ترمینال: هفت قدم و هشت واژه‌ای که لازم دارید.</p>
+          <a href="docs/00-start-here.md">از اینجا شروع کنید</a>
+        </div>
+        <div class="card">
+          <div class="tag">ساختن</div>
+          <h3>حرفه‌ای‌ام، کد می‌خواهم</h3>
+          <p>پنج اسکریپت، مسیرهای نسبی، و سه بررسی که نمی‌گذارد فیلم خراب بیرون بیاید.</p>
+          <a href="docs/06-reproduce.md">راهنمای بازسازی</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">منتشر شد</span>
+      <h2>این فیلم کجا زندگی می‌کند</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="tag">آپارات</div>
+          <h3>تماشا در آپارات</h3>
+          <p>صفحه‌ی فیلم روی آپارات — بدون فیلترشکن، با کیفیت پخش روان.</p>
+          <a href="https://aparat.com/v/nez1sa0">aparat.com/v/nez1sa0 ↗</a>
+        </div>
+        <div class="card">
+          <div class="tag">لینکدین</div>
+          <h3>روایت انگلیسی در لینکدین</h3>
+          <p>پست کوتاه برای مخاطب حرفه‌ای: چه ساخته شد، با چه ابزاری، و چه چیزی خراب شد.</p>
+          <a href="https://lnkd.in/p/dFyDq6Ar">پست لینکدین ↗</a>
+        </div>
+        <div class="card">
+          <div class="tag">گیت‌هاب</div>
+          <h3>همه‌چیز، در یک مخزن</h3>
+          <p>کد، پرامپت‌ها، صدا، تصاویر، و سیزده شکستِ مستندشده.</p>
+          <a href="https://github.com/pahlavanianmohammad/qoqnoos-teaser">مخزن گیت‌هاب ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">روش</span>
+      <h2>هفت قدم، به زبان آدمیزاد</h2>
+      <ol class="steps">
+        <li><div><b>اول فیلم را بنویس</b><span>هشت پاراگراف روایت؛ بریده از جایی که صدا نفس می‌گیرد.</span></div></li>
+        <li><div><b>تصویرها را بساز</b><span>هر تصویر یک «صحنه» است: نور، افق، و جای خالی برای متن.</span></div></li>
+        <li><div><b>حرکت بده، آرام</b><span>زوم آرام و محاسبه‌شده؛ نه اسلایدشو، نه لرزش.</span></div></li>
+        <li><div><b>کلمه‌ها را بگذار</b><span>کارت فارسی، تمام‌قاب، روشن‌شده روی همان هجایی که نامش را می‌برد.</span></div></li>
+        <li><div><b>صدا را مؤدب کن</b><span>موسیقی زیر راوی عقب می‌نشیند؛ هرگز قطع نمی‌شود.</span></div></li>
+        <li><div><b>بر حسب فریم ببر</b><span>۸۳٫۱۳ ثانیه، نه ۸۳. تعداد فریم را چک کن.</span></div></li>
+        <li><div><b>فریم را نگاه کن</b><span>در هر برش یک فریم ثابت؛ تصویر متحرک همه‌چیز را می‌بخشد.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">ابزار</span>
+      <h2>Qwen، QwenWork، و این‌که چرا ممکن شد</h2>
+      <p>
+        Qwen خانواده‌ی مدل‌های علی‌باباست: وزن‌باز، در اندازه‌های مختلف، و جدی در رقابت با مدل‌های بسته.
+        QwenWork اپلیکیشن عامل‌محور همان خانواده است — فایل، داده، اتصال به ابزارها، و یک کامپیوتر واقعی.
+      </p>
+      <p>
+        این فیلم را «تولید نکرد»؛ انجامش داد: تایم‌لاین ۲۴۹۴ فریمی را نگه داشت، رندرکننده را نوشت،
+        داکینگ موسیقی را اندازه گرفت، وایر مارک را از آسمان بازسازی کرد، و در پایان
+        <a href="docs/09-skills.md">مهارت‌های بعدی خودش را پیشنهاد داد</a>.
+      </p>
+      <div class="quote">
+        «لازم نیست با هوش مصنوعی‌ای که یک شرکت تحویل می‌دهد بسازیم، یا منتظر نسخه‌ی بعد بمانیم.
+        می‌تواند نشست خودش را بخواند، اشتباهش را بنویسد و درسش را نگه دارد — مثل یک آدم.»
+      </div>
+      <p class="muted">ماجرای کامل، با منابع: <a href="docs/11-qwen.md">docs/11-qwen.md</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">بخش صادقانه</span>
+      <h2>سیزده چیز خراب شد</h2>
+      <p>
+        دریفت ۰٫۱۳۳ ثانیه‌ای که همه‌ی صحنه‌های بعد را جابه‌جا کرد. پنل نیمه‌شفافی که دو بار
+        کامپوزیت شد و نوار تیره پشت خط‌ها گذاشت. لوگویی که روی یک صحنه ناپدید شد.
+        موسیقی‌ای که «خاموش» شنیده می‌شد چون داکینگش ۹٫۳ دسی‌بل بود.
+      </p>
+      <p>
+        هر سیزده مورد، با راه‌حلش، در <a href="docs/failures.fa.md">failures.fa.md</a> نوشته شده —
+        چون بخش جذاب تولید با هوش مصنوعی خروجی نیست؛ مسیر است.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">برای کسانی که می‌خواهند بسازند</span>
+      <h2>همه‌ی پرامپت‌ها، بدون راز</h2>
+      <p>
+        متن روایت که به مدل صدا داده شد، الگوی پرامپت تصویر، بریف کامل ویدیو با نگاتیو‌پرامپت و
+        تنظیمات، و جمله‌هایی که وقتی چیزی غلط بود گفتم — همه در یک فایل.
+      </p>
+      <div class="files">
+        <div><code>docs/10-prompts.md</code> — پرامپت‌ها و تصحیح‌ها</div>
+        <div><code>assets/prompts/phoenix-shot-03.md</code> — بریف ویدیو</div>
+        <div><code>docs/01-pipeline.md</code> — پنج مرحله با کد</div>
+        <div><code>docs/02-audio.md</code> — عددهای صدا</div>
+        <div><code>docs/03-visual-language.md</code> — تایپ و رنگ</div>
+        <div><code>docs/04-decisions.md</code> — هشت دوراهی</div>
+        <div><code>docs/05-toolchain.md</code> — هر مدل چه کرد</div>
+        <div><code>launch/</code> — انتشار در گیت‌هاب، تلگرام، آپارات</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="row">
+        <div>
+          ساخته‌ی <b>محمد پهلوانیان</b> · با <b>QwenWork</b> (مدل deepseek‑v4.1‑flash) · صدا: Gemini 3.8 Flash TTS
+        </div>
+        <div>
+          <a href="https://github.com/pahlavanianmohammad/qoqnoos-teaser">GitHub</a> ·
+          <a href="https://aparat.com/v/nez1sa0">آپارات</a> ·
+          <a href="https://lnkd.in/p/dFyDq6Ar">لینکدین</a> ·
+          <a href="LICENSE.md">مجوز</a> ·
+          <a href="README.md">README</a>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:14px">
+        کد: MIT · متن: CC BY 4.0 · تصاویر، صدا و برند: حقوق صاحبانشان محفوظ · موسیقی: رویالتی‌فری
+      </p>
+    </div>
+  </footer>
+
+</div>
+
+<!-- ============================ ENGLISH ============================ -->
+<div id="lang-en" lang="en" dir="ltr" class="hide">
+  <section class="hero">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <span class="eyebrow">Qoqnoos · a national AI content event</span>
+          <h1>Agentic AI Video Mastering</h1>
+          <p class="lead">
+            An 83-second film with no camera, no editor and no motion-graphics suite —
+            made in conversation with an AI agent, and documented step by step.
+          </p>
+          <p class="muted">
+            This page is for two people: the one who is new and wants to know what happened,
+            and the one who is technical and wants to run it again.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="renders/qoqnoos-teaser-83s.mp4">Watch the film</a>
+            <a class="btn" href="https://aparat.com/v/nez1sa0">Watch on Aparat ↗</a>
+            <a class="btn" href="docs/00-start-here.md">Start here</a>
+            <a class="btn" href="https://github.com/pahlavanianmohammad/qoqnoos-teaser">GitHub repo</a>
+          </div>
+        </div>
+        <div>
+          <video controls preload="none" poster="gallery/01-title.jpg" playsinline>
+            <source src="renders/qoqnoos-teaser-83s.mp4" type="video/mp4">
+            Your browser cannot play this video. <a href="renders/qoqnoos-teaser-83s.mp4">Download</a>
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">At a glance</span>
+      <h2>What the film actually is</h2>
+      <div class="stats">
+        <div class="stat"><b>83.13</b><span>seconds · 2494 frames</span></div>
+        <div class="stat"><b>0</b><span>hands on the timeline</span></div>
+        <div class="stat"><b>13</b><span>documented failures, with fixes</span></div>
+        <div class="stat"><b>1</b><span>voice take, 105 seconds</span></div>
+      </div>
+      <p style="margin-top:26px">
+        The event had a poster and a brief, but no footage. Nine stills were generated,
+        a five-second clip was repaired and retimed, the script was read in a single take,
+        and a Python/ffmpeg pipeline put it all together — counted in frames, not seconds.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Where do I start?</span>
+      <h2>Three doors, for three people</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="tag">WATCH</div>
+          <h3>I just want to see it</h3>
+          <p>83 seconds, Persian narration. That is all.</p>
+          <a href="renders/qoqnoos-teaser-83s.mp4">The film</a>
+        </div>
+        <div class="card">
+          <div class="tag">LEARN</div>
+          <h3>I am new to this</h3>
+          <p>No jargon, no terminal: seven steps and the eight words you need.</p>
+          <a href="docs/00-start-here.md">Start here</a>
+        </div>
+        <div class="card">
+          <div class="tag">BUILD</div>
+          <h3>I am technical</h3>
+          <p>Five scripts, relative paths, and three checks that stop a broken film leaving.</p>
+          <a href="docs/06-reproduce.md">Reproduce it</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">It is out</span>
+      <h2>Where the film lives</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="tag">APARAT</div>
+          <h3>Watch on Aparat</h3>
+          <p>The Persian watch page — no VPN needed, and it outlives any channel post.</p>
+          <a href="https://aparat.com/v/nez1sa0">aparat.com/v/nez1sa0 ↗</a>
+        </div>
+        <div class="card">
+          <div class="tag">LINKEDIN</div>
+          <h3>The English post</h3>
+          <p>The short version for a professional audience: what was made, with what, and what broke.</p>
+          <a href="https://lnkd.in/p/dFyDq6Ar">Read the post ↗</a>
+        </div>
+        <div class="card">
+          <div class="tag">GITHUB</div>
+          <h3>Everything, in one repo</h3>
+          <p>Code, prompts, audio, stills, and the thirteen documented failures.</p>
+          <a href="https://github.com/pahlavanianmohammad/qoqnoos-teaser">The repository ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Method</span>
+      <h2>Seven steps, in plain words</h2>
+      <ol class="steps">
+        <li><div><b>Write the film first</b><span>Eight paragraphs of narration, cut where the voice breathes.</span></div></li>
+        <li><div><b>Make the images</b><span>Each one a scene: light, horizon, and quiet space for the words.</span></div></li>
+        <li><div><b>Move them slowly</b><span>A computed push, not a slideshow and not a shake.</span></div></li>
+        <li><div><b>Put the words on</b><span>Persian cards, full-frame, landing on the syllable that names them.</span></div></li>
+        <li><div><b>Make the sound polite</b><span>The bed steps back under the narrator; it never switches off.</span></div></li>
+        <li><div><b>Cut in frames</b><span>83.13 seconds, not 83. Check the count.</span></div></li>
+        <li><div><b>Look at a still</b><span>At every cut. The moving picture forgives everything.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Tools</span>
+      <h2>Qwen, QwenWork, and why this was possible</h2>
+      <p>
+        Qwen is Alibaba's model family: open-weight, in many sizes, competing seriously with
+        the closed frontier. QwenWork is the agentic app built on it — files, data, connectors,
+        and a real computer it can operate.
+      </p>
+      <p>
+        It did not "generate" this film; it executed it: held a 2494-frame plan, wrote the
+        renderer, measured the music duck, rebuilt a watermark out of the sky — and at the end
+        <a href="docs/09-skills.md">proposed its own next skills</a>.
+      </p>
+      <div class="quote">
+        "You do not have to live with the intelligence a company ships you, or wait for the
+        next model. It can read its own session, write down what it got wrong, and keep the
+        lesson — the way a person does."
+      </div>
+      <p class="muted">The longer story, with sources: <a href="docs/11-qwen.md">docs/11-qwen.md</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">The honest part</span>
+      <h2>Thirteen things broke</h2>
+      <p>
+        A 0.133-second drift that shifted every scene after it. A semi-transparent panel
+        composited twice, leaving dark strips behind the text. A logo that vanished on the one
+        scene that started dark. Music that sounded "switched off" because its duck was 9.3 dB.
+      </p>
+      <p>
+        All thirteen, with fixes, are in <a href="docs/failures.md">failures.md</a> — because
+        the interesting part of AI production is not the output. It is the trail.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">For people who want to build</span>
+      <h2>Every prompt, with nothing hidden</h2>
+      <p>
+        The narration text as it went to the voice model, the image-prompt pattern, the full
+        video brief with its negative prompt and settings, and the sentences I said when
+        something was wrong — all in one file.
+      </p>
+      <div class="files">
+        <div><code>docs/10-prompts.md</code> — prompts and corrections</div>
+        <div><code>assets/prompts/phoenix-shot-03.md</code> — the video brief</div>
+        <div><code>docs/01-pipeline.md</code> — five stages, with code</div>
+        <div><code>docs/02-audio.md</code> — the sound numbers</div>
+        <div><code>docs/03-visual-language.md</code> — type and colour</div>
+        <div><code>docs/04-decisions.md</code> — eight forks in the road</div>
+        <div><code>docs/05-toolchain.md</code> — what each model did</div>
+        <div><code>launch/</code> — GitHub, Telegram, Aparat</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="row">
+        <div>
+          Made by <b>Mohammad Pahlavanian</b> · with <b>QwenWork</b> (deepseek‑v4.1‑flash) · voice: Gemini 3.8 Flash TTS
+        </div>
+        <div>
+          <a href="https://github.com/pahlavanianmohammad/qoqnoos-teaser">GitHub</a> ·
+          <a href="https://aparat.com/v/nez1sa0">Aparat</a> ·
+          <a href="https://lnkd.in/p/dFyDq6Ar">LinkedIn</a> ·
+          <a href="LICENSE.md">License</a> ·
+          <a href="README.md">README</a>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:14px">
+        Code MIT · text CC BY 4.0 · images, voice and brand reserved by their owners · music royalty-free
+      </p>
+    </div>
+  </footer>
+</div>
+
+</main>
+
+<script>
+(function () {
+  var fa = document.getElementById("lang-fa");
+  var en = document.getElementById("lang-en");
+  var bfa = document.getElementById("btn-fa");
+  var ben = document.getElementById("btn-en");
+
+  function set(lang, remember) {
+    var isFa = lang === "fa";
+    fa.classList.toggle("hide", !isFa);
+    en.classList.toggle("hide", isFa);
+    document.documentElement.lang = lang;
+    document.documentElement.dir = isFa ? "rtl" : "ltr";
+    bfa.setAttribute("aria-pressed", String(isFa));
+    ben.setAttribute("aria-pressed", String(!isFa));
+    if (remember) { try { localStorage.setItem("qoqnoos-lang", lang); } catch (e) {} }
+  }
+
+  bfa.addEventListener("click", function () { set("fa", true); });
+  ben.addEventListener("click", function () { set("en", true); });
+
+  var saved = null;
+  try { saved = localStorage.getItem("qoqnoos-lang"); } catch (e) {}
+  set(saved === "en" ? "en" : "fa", false);
+})();
+</script>
+
+</body>
+</html>

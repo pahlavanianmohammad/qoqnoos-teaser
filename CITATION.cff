@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you reference this production record, cite it as below."
+title: "Agentic AI Video Mastering — the Qoqnoos event teaser"
+abstract: >-
+  Production record of a national AI content-creation event teaser: a 2494-frame,
+  83.13-second film assembled from generated stills, one repaired five-second clip,
+  a single Gemini 3.8 Flash TTS narration take, and a Python/ffmpeg pipeline written
+  entirely through natural-language direction of an agentic AI (QwenWork on
+  deepseek-v4.1-flash). Includes the render code, the audio graph, the timeline,
+  and thirteen documented failures with their fixes.
+authors:
+  - family-names: "Pahlavanian"
+    given-names: "Mohammad"
+    affiliation: "Event organiser"
+    note: "Concept, direction, script, decisions"
+  - name: "QwenWork (agent) on deepseek-v4.1-flash"
+    note: "Execution, code, documentation"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+keywords:
+  - video production
+  - ffmpeg
+  - agentic AI
+  - Persian typography
+  - text-to-speech
+  - timeline
+type: software
+repository-code: "https://github.com/<your-account>/qoqnoos-teaser"

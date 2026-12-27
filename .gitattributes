@@ -1,0 +1,19 @@
+# normalise text, never let git "fix" the media
+* text=auto eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.cff   text eol=lf
+
+*.mp4   binary
+*.m4a   binary
+*.wav   binary
+*.mp3   binary
+*.png   binary
+*.jpg   binary
+*.pdf   binary
+
+# If this repository grows past ~200 MB, move the media to LFS:
+#   git lfs install
+#   git lfs track "*.mp4" "*.wav" "*.png"
+#   1.8 GB is the ceiling here; renders/ alone is 64 MB.

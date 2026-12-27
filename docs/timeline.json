@@ -1,0 +1,167 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "total_frames": 2494,
+  "total_seconds": 83.133,
+  "scenes": [
+    {
+      "n": 1,
+      "id": "01a",
+      "segment": "s1a.mp4",
+      "label": "Ash + title",
+      "start_frame": 0,
+      "frames": 232,
+      "end_frame": 231,
+      "start": 0.0,
+      "duration": 7.733
+    },
+    {
+      "n": 2,
+      "id": "01b",
+      "segment": "s1b.mp4",
+      "label": "Ignition + tagline",
+      "start_frame": 232,
+      "frames": 202,
+      "end_frame": 433,
+      "start": 7.733,
+      "duration": 6.733
+    },
+    {
+      "n": 3,
+      "id": "02",
+      "segment": "s2f.mp4",
+      "label": "Phoenix (video)",
+      "start_frame": 434,
+      "frames": 263,
+      "end_frame": 696,
+      "start": 14.467,
+      "duration": 8.767
+    },
+    {
+      "n": 4,
+      "id": "03",
+      "segment": "s3.mp4",
+      "label": "Creator",
+      "start_frame": 697,
+      "frames": 178,
+      "end_frame": 874,
+      "start": 23.233,
+      "duration": 5.933
+    },
+    {
+      "n": 5,
+      "id": "04",
+      "segment": "s4.mp4",
+      "label": "Five axes card",
+      "start_frame": 875,
+      "frames": 713,
+      "end_frame": 1587,
+      "start": 29.167,
+      "duration": 23.767
+    },
+    {
+      "n": 6,
+      "id": "05",
+      "segment": "s5.mp4",
+      "label": "Open to all",
+      "start_frame": 1588,
+      "frames": 211,
+      "end_frame": 1798,
+      "start": 52.933,
+      "duration": 7.033
+    },
+    {
+      "n": 7,
+      "id": "06",
+      "segment": "s6.mp4",
+      "label": "Prize",
+      "start_frame": 1799,
+      "frames": 220,
+      "end_frame": 2018,
+      "start": 59.967,
+      "duration": 7.333
+    },
+    {
+      "n": 8,
+      "id": "07",
+      "segment": "s7.mp4",
+      "label": "Bootcamp",
+      "start_frame": 2019,
+      "frames": 210,
+      "end_frame": 2228,
+      "start": 67.3,
+      "duration": 7.0
+    },
+    {
+      "n": 9,
+      "id": "08",
+      "segment": "s8.mp4",
+      "label": "Poster endcard",
+      "start_frame": 2229,
+      "frames": 265,
+      "end_frame": 2493,
+      "start": 74.3,
+      "duration": 8.833
+    }
+  ],
+  "vo_blocks": [
+    {
+      "n": 1,
+      "start": 1.56,
+      "duration": 12.06,
+      "end": 13.62,
+      "text_fa": "ققنوس. رویداد ملی تولید محتوا با هوش مصنوعی. پرنده‌ای که از خاکستر برمی‌خیزد، تا حماسه‌ی «ایران قوی» را روایت کند."
+    },
+    {
+      "n": 2,
+      "start": 14.73,
+      "duration": 8.02,
+      "end": 22.75,
+      "text_fa": "اینجا، خلاقیت و فناوری دست در دست هم می‌دهند، تا شکوه این سرزمین را به تصویر بکشند."
+    },
+    {
+      "n": 3,
+      "start": 23.54,
+      "duration": 5.14,
+      "end": 28.68,
+      "text_fa": "از همه‌ی آفرینندگان محتوا دعوت می‌کنیم: بال‌هایتان را باز کنید."
+    },
+    {
+      "n": 4,
+      "start": 29.53,
+      "duration": 22.88,
+      "end": 52.41,
+      "text_fa": "پنج محور، پنج روایت: ایرانِ زخمی، اما استوار و امیدوار؛ سروی، و سرنوشتت ماندن است، ایران؛ اسطوره‌های مدافع وطن در ادبیات ایران؛ مقاومت در تاریخ، و مقاومتِ تاریخیِ ایرانیان؛ طلای سیاه، و چشمِ طمعِ بیگانگان."
+    },
+    {
+      "n": 5,
+      "start": 53.24,
+      "duration": 6.28,
+      "end": 59.52,
+      "text_fa": "شرکت برای همگان آزاد است. هر کس داستانی برای گفتن دارد، جایش اینجاست."
+    },
+    {
+      "n": 6,
+      "start": 60.28,
+      "duration": 6.57,
+      "end": 66.85,
+      "text_fa": "بیش از پنجاه میلیون تومان جایزه‌ی نقدی... پاداشی برای روایت‌هایی که دیده می‌شوند."
+    },
+    {
+      "n": 7,
+      "start": 67.61,
+      "duration": 6.2,
+      "end": 73.81,
+      "text_fa": "و برای برگزیدگان، یک بوت‌کمپ یک‌روزه‌ی هوش مصنوعی، با آموزش تخصصی."
+    },
+    {
+      "n": 8,
+      "start": 74.86,
+      "duration": 3.99,
+      "end": 78.85,
+      "text_fa": "ققنوس. مهلت ارسال آثار: ششم دی‌ماه."
+    }
+  ],
+  "vo_total": 71.14
+}
