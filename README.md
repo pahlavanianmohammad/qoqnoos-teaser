@@ -6,6 +6,8 @@
 
 A field notebook by **Mohammad Pahlavanian** · Built with **QwenWork** · [English](#english) · [فارسی](#فارسی)
 
+[وبسایت من ↗](https://pahlavanianmohammad.gt.tc) · [Website ↗](https://pahlavanianmohammad.gt.tc)
+
 ![The opening card](gallery/01-title.jpg)
 
 ---

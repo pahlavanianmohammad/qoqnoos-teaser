@@ -43,6 +43,10 @@
   }
   .langs button[aria-pressed="true"]{background:var(--gold); color:#141210; font-weight:700}
   .langs button:focus-visible{outline:2px solid var(--gold); outline-offset:-2px}
+  .site-link{font-size:13.5px; color:var(--muted); border-bottom:0; padding:6px 2px; white-space:nowrap}
+  .site-link:hover{color:var(--gold)}
+  html[dir="rtl"] .only-en{display:none}
+  html[dir="ltr"] .only-fa{display:none}
 
   section{padding:64px 0; border-bottom:1px solid var(--line)}
   section:last-of-type{border-bottom:0}
@@ -115,6 +119,10 @@
     .cards{grid-template-columns:1fr}
     .files{columns:1}
   }
+  @media (max-width:600px){
+    .brand span{display:none}
+    .brand div{font-size:12.5px}
+  }
 </style>
 </head>
 <body>
@@ -126,6 +134,7 @@
       <div>Agentic AI Video Mastering <span>· Qoqnoos</span></div>
     </div>
     <div class="spacer"></div>
+    <a class="site-link" href="https://pahlavanianmohammad.gt.tc" rel="me noopener"><span class="only-fa">وبسایت من</span><span class="only-en">Website</span></a>
     <div class="langs" role="group" aria-label="Language">
       <button id="btn-fa" aria-pressed="true">فارسی</button>
       <button id="btn-en" aria-pressed="false">English</button>
@@ -325,6 +334,7 @@
           <a href="https://github.com/pahlavanianmohammad/qoqnoos-teaser">GitHub</a> ·
           <a href="https://aparat.com/v/nez1sa0">آپارات</a> ·
           <a href="https://lnkd.in/p/dFyDq6Ar">لینکدین</a> ·
+          <a href="https://pahlavanianmohammad.gt.tc" rel="me noopener">وبسایت من</a> ·
           <a href="LICENSE.md">مجوز</a> ·
           <a href="README.md">README</a>
         </div>
@@ -529,6 +539,7 @@
           <a href="https://github.com/pahlavanianmohammad/qoqnoos-teaser">GitHub</a> ·
           <a href="https://aparat.com/v/nez1sa0">Aparat</a> ·
           <a href="https://lnkd.in/p/dFyDq6Ar">LinkedIn</a> ·
+          <a href="https://pahlavanianmohammad.gt.tc" rel="me noopener">Website</a> ·
           <a href="LICENSE.md">License</a> ·
           <a href="README.md">README</a>
         </div>
