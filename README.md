@@ -8,6 +8,8 @@ A field notebook by **Mohammad Pahlavanian** · Built with **QwenWork** · [Engl
 
 [وبسایت من ↗](https://pahlavanianmohammad.gt.tc) · [Website ↗](https://pahlavanianmohammad.gt.tc)
 
+[جعبه‌ابزارهای ققنوس ↗](https://github.com/pahlavanianmohammad/qoqnoos-toolkits) — سه بسته‌ی آموزشی برای رویداد · [Qoqnoos Toolkits ↗](https://github.com/pahlavanianmohammad/qoqnoos-toolkits) — three teaching toolkits for the event
+
 ![The opening card](gallery/01-title.jpg)
 
 ---
