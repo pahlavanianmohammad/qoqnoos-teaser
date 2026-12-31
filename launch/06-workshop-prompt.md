@@ -22,7 +22,7 @@ The workshop's spine: **you are the director, the agent is the crew.** The runni
 
 ## Hard requirements for the 3-hour session (180 minutes)
 
-1. Total = exactly 180 minutes, minute by minute, no hand-waving. Solid teaching = 120 minutes minimum.
+1. Total = 180 minutes, laid out as a **general run of show**: 6–9 blocks of roughly 10–30 minutes each, with start–end time ranges (not per-minute scripting). Solid teaching = 120 minutes minimum. State the sum.
 2. **Two Q&A sections**: one mid-session (~10 min) and one closing (~15 min).
 3. **At least four short exercises**, each completable by a student inside QwenWork in **≤10 minutes**, and each exercise block (instructions + do + check) ≤12 minutes. No long-running tasks: no video renders, no multi-minute image batches, no paid media credits. Everything the students run must be free and local: ffmpeg, Python + Pillow, a text file, `edge-tts` at most.
 4. Each exercise comes with the **exact prompt to paste** into QwenWork, the expected result, a 2-minute verification step, and a "if this fails, say this" recovery line.
@@ -40,7 +40,7 @@ The workshop's spine: **you are the director, the agent is the crew.** The runni
 ### Phase 1 (do this first, in this reply): the plan for my approval
 
 Return, in Persian with English headings where natural:
-   a) A minute-by-minute run-of-show table (time · segment · what happens · who talks · materials). Check that the arithmetic sums to 180 and state the sum.
+   a) A general run-of-show table — 6–9 blocks, each with a start–end time range (time range · block · what happens in one line · who leads · materials). Check that it sums to 180 and state the sum. No per-minute breakdown; I want the shape, not a teleprompter.
    b) The slide list, numbered, one line each (title + what is on it). Aim for 30–40 slides; no wall-of-text slides.
    c) The four (or more) exercises, each with its exact prompt and expected output.
    d) The two Q&A blocks: the question I should ask to open each one.
