@@ -60,7 +60,7 @@ Create `workshop/` in the repo with:
 ## Coordination and safety
 
 - Another chat may be editing this repo at the same time. Before any push: `git pull --rebase --autostash origin main`. Keep commits small. Host shell works better than a sandbox here (sandbox runs into ACL errors on this machine): use the host shell, e.g.
-  `export GIT_ASKPASS="/c/Users/Mohammad/AppData/Local/Temp/qwenwork/askpass.sh" GIT_TERMINAL_PROMPT=0` then `git push`.
+  `export GIT_ASKPASS="/c/Users/Mohammad/AppData/Local/Temp/qwenwork/askpass_main.sh" GIT_TERMINAL_PROMPT=0` then `git push`.
 - A GitHub token for `pahlavanianmohammad` sits at `C:\Users\Mohammad\AppData\Local\Temp\qwenwork\gh_token_main.txt`. Never print it, never commit it.
 - Never invent facts about me (titles, numbers, affiliations). Ask or omit.
 - Never claim something is built/verified unless you checked it. Render slides to a PDF or PNG and look at them before saying the deck is ready.

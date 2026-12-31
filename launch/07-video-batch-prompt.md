@@ -48,7 +48,7 @@ One frame, four panes, same moment: raw still (`assets/stills/03-rise.png`) → 
 
 - Put the build scripts in `pipeline/` next to the existing stages (`pipeline/tutorial/`, `pipeline/announcement/`), relative paths only, deterministic, re-runnable, and add `make announcement`, `make tutorial`, `make side-by-side` targets.
 - Verify before you say it is done: `ffprobe` each file (duration, frames, fps, codecs), inspect at least three frames of each with vision, confirm the SRT timing against the audio, and report measured loudness. Do not report a check you did not run.
-- Then add to `renders/`, a short "Watch" block in `README.md` (both languages), update `launch/04-status.md`, commit small and push to `main` from the host shell (sandbox shell hits ACL errors on this machine): `export GIT_ASKPASS="/c/Users/Mohammad/AppData/Local/Temp/qwenwork/askpass.sh" GIT_TERMINAL_PROMPT=0`, and `git pull --rebase --autostash origin main` first — another chat may be editing the repo.
+- Then add to `renders/`, a short "Watch" block in `README.md` (both languages), update `launch/04-status.md`, commit small and push to `main` from the host shell (sandbox shell hits ACL errors on this machine): `export GIT_ASKPASS="/c/Users/Mohammad/AppData/Local/Temp/qwenwork/askpass_main.sh" GIT_TERMINAL_PROMPT=0`, and `git pull --rebase --autostash origin main` first — another chat may be editing the repo.
 - Token at `C:\Users\Mohammad\AppData\Local\Temp\qwenwork\gh_token_main.txt`; never print it, never commit it.
 - Ask me before any change of direction, any new paid generation, or anything that needs a claim about me that is not in the repo.
 
